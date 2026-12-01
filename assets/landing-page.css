@@ -497,3 +497,19 @@
 .landing-cta .button {
   margin-top: 2.4rem;
 }
+
+/* ---------------------------------------------------------------------------
+   Mixed-language copy - each paragraph (or line, after a line break) takes
+   its direction from its own first strong character, so Farsi or Arabic
+   reads right to left and English left to right inside the same field.
+   --------------------------------------------------------------------------- */
+.landing-hero__text,
+.landing-highlight__text,
+.landing-cta__text,
+.landing-enquiry__intro,
+.landing-spotlight__text p,
+.landing-story__text :is(p, li, h2, h3, h4, blockquote),
+.landing-row__content .rte :is(p, li, h2, h3, h4, blockquote),
+.landing-faq .accordion__content :is(p, li, h2, h3, h4, blockquote) {
+  unicode-bidi: plaintext;
+}
